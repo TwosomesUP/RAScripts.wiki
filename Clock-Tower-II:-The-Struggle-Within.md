@@ -108,7 +108,8 @@ Must have saved Kathryn and locked Stephanie in the 1F Master Bedroom
 ### [Hallpass](https://retroachievements.org/achievement/494718)
 _Find the Corridor Key in Chapter 1_
 <pre wrap>
-Found by speaking to Philip as Alyssa in the 1F Entryway after discovering the Cursed Statue has gone missing in Stephanie's Room
+Found by speaking to Philip as Alyssa in the 1F Entryway after discovering the Cursed Statue 
+has gone missing in Stephanie's Room
 
 Can also be found in the 1F Dinette if you speak to Philip as Bates. This will lead to Ending K.
 </pre>
