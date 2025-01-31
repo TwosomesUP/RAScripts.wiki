@@ -23,55 +23,20 @@ Without further ado, let's jump into it!
 
 # 3) Walkthrough
 
-**Chapter 1: Yellow Cursed Doll**
+### Chapter 1 - Yellow Cursed Doll
 
-Starting from the 1F Entryway, flip the switch next to the left most door on the left wall and enter the 1F Toilet
+### Chapter 2 - 
 
-Examine the leg sticking out of the toilet then exit back into the 1F Entryway
-
-Move to the next door on the left wall and enter the 1F Bathroom
-
-Examine the cupboard on the left wall to find the [Dining Key]
-
-[Hint 1](Examine the washing machine on the left wall to find Hint# 1
-
-Examine the torso in the tub and exit back into the 1F Entryway
-
-Move to the final door at the end of the 1F Entryway and enter the 1F Dining Hall
-
-Unlock the left door on the right on the right wall to unlock the 1F Dinette and enter
-
-Examine the arm on the dining table and return to the 1F Entryway
-
-Go up the stairs to the 2F Stairwell
-
-Move to the right most door on the right wall and enter the 2F Hallway
-
-Move to the right most door on the left wall and enter Ashley's Room
-
-Examine the [Piano]
-
-Examine the box on the floor to find the final [Body Part]
-
-As Bates, return to the 1F Dinette
-
-Pick up the [Amulet] on the floor
-
-[Poltergeist Event 1](#poltergeist-event-1)
-
-[test](#bon)
-
-Move to the door on the back wall and enter the 1F Kitchen
-
-Examine the China Cabinet to trigger a poltergeist event
+### Chapter 3 - 
 
 # 4) Achievement Guides
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560638.png">
 
-#### [Bon Appetit (2)](https://retroachievements.org/achievement/494711)
+### [Bon Appetit (2)](https://retroachievements.org/achievement/494711)
 _Find the Dining Key in Chapter 1_
->! Found in the 1F Bathroom in a cupboard
+Found in the 1F Bathroom in a cupboard
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560639.png">
@@ -79,28 +44,31 @@ _Find the Dining Key in Chapter 1_
 ### [Head, Shoulders, Knees and Toes (2)](https://retroachievements.org/achievement/494712)
 _Find all of the misplaced body parts in Chapter 1_
 #### Body Part 1
->! Found in the 1F Toilet in the toilet
+Found in the 1F Toilet in the toilet
 #### Body Part 2
->! Found in the 1F Bathroom in the bathtub
+Found in the 1F Bathroom in the bathtub
 #### Body Part 3
->! Found in the 1F Dinette on the table
+Found in the 1F Dinette on the table
 #### Body Part 4
->! Found in Ashley's Room on the second floor in a box
+Found in Ashley's Room on the second floor in a box
+
 ---
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560640.png">
 
-#### [Gotta Be Me (2)](https://retroachievements.org/achievement/494713)
+### [Gotta Be Me (2)](https://retroachievements.org/achievement/494713)
 _Find the Amulet in Chapter 1_
->! Found in the 1F Dinette on the floor after becoming Bates for the first time
+Found in the 1F Dinette on the floor after becoming Bates for the first time
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560641.png">
 
-#### [Bring Me to Life (2)](https://retroachievements.org/achievement/494714)
+### [Bring Me to Life (2)](https://retroachievements.org/achievement/494714)
 _Get a fright from the Samurai Armor in Chapter 1_
->! After finding the Amulet you can interact with the Samurai in the 2F Stairwell.
->! To be sure you don't get Ending G, you must interact with it before finding the Cursed Statue in Stephanie's room for the first time
+After finding the Amulet you can interact with the Samurai in the 2F Stairwell.
+To be sure you don't get Ending G, you must interact with it before finding the Cursed Statue in Stephanie's room for the first time
+
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560642.png">
