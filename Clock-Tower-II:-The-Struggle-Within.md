@@ -76,7 +76,7 @@ _Find the Dining Key in Chapter 1_
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560639.png">
 
-#### [Head, Shoulders, Knees and Toes (2)](https://retroachievements.org/achievement/494712)
+### [Head, Shoulders, Knees and Toes (2)](https://retroachievements.org/achievement/494712)
 _Find all of the misplaced body parts in Chapter 1_
 #### Body Part 1
 >! Found in the 1F Toilet in the toilet
