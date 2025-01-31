@@ -35,89 +35,103 @@ Without further ado, let's jump into it!
 
 ### [Bon Appetit](https://retroachievements.org/achievement/494711)
 _Find the Dining Key in Chapter 1_
-
+<pre>
 Found in the 1F Bathroom in a cupboard
-
----
+</pre>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560639.png">
 
 ### [Head, Shoulders, Knees and Toes](https://retroachievements.org/achievement/494712)
 _Find all of the misplaced body parts in Chapter 1_
-
-**Part 1**  
+<pre>
+- Part 1 -
 Found in the 1F Toilet in the toilet
 
-**Part 2**  
+- Part 2 -
 Found in the 1F Bathroom in the bathtub
 
-**Part 3**  
+- Part 3 -
 Found in the 1F Dinette on the table
 
-**Part 4**  
-Found in Ashley's Room on the second floor in a box
-
-#
+- Part 4 -
+Found in Ashley's Room in a box on the floor
+</pre>
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560640.png">
 
 ### [Gotta Be Me](https://retroachievements.org/achievement/494713)
 _Find the Amulet in Chapter 1_
-> Found in the 1F Dinette on the floor after becoming Bates for the first time
+<pre>
+Found in the 1F Dinette on the floor after becoming Bates for the first time
+</pre>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560641.png">
 
 ### [Bring Me to Life](https://retroachievements.org/achievement/494714)
 _Get a fright from the Samurai Armor in Chapter 1_
-> After finding the Amulet you can interact with the Samurai in the 2F Stairwell  
-> To be sure you don't get Ending G, you must interact with the Samurai Armor before finding the Cursed Statue in Stephanie's room for the first time
+<pre>
+After finding the Amulet you can interact with the Samurai in the 2F Stairwell
+
+To be sure you don't get Ending G, you must interact with the Samurai Armor before finding the Cursed Statue in Stephanie's room for the first time
+</pre>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560642.png">
 
 ### [Keeper of the Key](https://retroachievements.org/achievement/494715)
 _Find the Master Bedroom Key in Chapter 1_
-> Found in Michael's Room after interacting with the Cursed Statue in Stephanies Room for the first time
----
+<pre>
+Found in Michael's Room after interacting with the Cursed Statue in Stephanies Room for the first time
+</pre>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560643.png">
 
 ### [Because We Can Can](https://retroachievements.org/achievement/494716)
 _Find the Oil Can in Chapter 1_
-> _Found in the 1F Storage Room after saving Kathryn and locking Stephanie in the 1F Master Bedroom_
-> _You must interact with the heater twice before you can acquire it_
----
+<pre>
+Found in the 1F Storage Room after saving Kathryn and locking Stephanie in the 1F Master Bedroom
+
+You must interact with the heater twice before you can acquire it
+</pre>
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560644.png">
 
 ### [A Letter from Home](https://retroachievements.org/achievement/494717)
 _Read a letter from your father unfolding the mystery of the curse in Chapter 1_
->! Found in the 1F Master Bedroom after speaking to Kathryn in the 1F Storage Room
->! Must have saved Kathryn and locked Stephanie in the 1F Master Bedroom
----
+<pre>
+Found in the 1F Master Bedroom after speaking to Kathryn in the 1F Storage Room
+
+Must have saved Kathryn and locked Stephanie in the 1F Master Bedroom
+</pre>
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560645.png">
 
 ### [Hallpass](https://retroachievements.org/achievement/494718)
 _Find the Corridor Key in Chapter 1_
->! Found by speaking to Philip as Alyssa in the 1F Entryway after discovering the Cursed Statue has gone missing in Stephanie's Room
->! Can also be found in the 1F Dinette if you speak to Philip as Bates. This will lead to Ending K.
----
+<pre>
+Found by speaking to Philip as Alyssa in the 1F Entryway after discovering the Cursed Statue has gone missing in Stephanie's Room
+
+Can also be found in the 1F Dinette if you speak to Philip as Bates. This will lead to Ending K.
+</pre>
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560646.png">
 
 ### [Light it Up](https://retroachievements.org/achievement/494719)
 _Find the Lighter in Chapter 1_
->! Found in the Basement on the table after acquiring the Corridor Key from Philip
->! Must not be on the Ending K route
----
+<pre>
+Found in the Basement on the table after acquiring the Corridor Key from Philip
+
+Must not be on the Ending K route
+</pre>
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560647.png">
 
 ### [Hot Tip](https://retroachievements.org/achievement/494720)
 _Find the Cursed Statue in Chapter 1_
->! Found in the 1F Den after speaking to Philip in the Basement 
->! In order for it to appear you must travel to at least the 1F Dinette and then re-enter the 1F Den. You'll be able to pick the statue up after speaking to Philip
----
+<pre>
+Found in the 1F Den after speaking to Philip in the Basement
+
+In order for it to appear you must travel to at least the 1F Dinette and then re-enter the 1F Den. You'll be able to pick the statue up after speaking to Philip
+</pre>
     
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560648.png">
 
