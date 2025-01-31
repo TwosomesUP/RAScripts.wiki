@@ -1,6 +1,6 @@
 ![Image](https://media.retroachievements.org/Images/047491.png)
 
-# 1) Synopsis
+# Synopsis
 
 |   |   |
 |:--|:--|
@@ -11,7 +11,7 @@
 |Does difficulty affect achievements?|Not applicable|
 |Hardest achievement of the set|I Will Survive|
 
-# 2) Introduction
+# Introduction
 
 Technically the third game in the series, Clock Tower II: The Struggle Within (aka Clock Tower: Ghost Head) was released in North America as a follow up to its 1996 predecessor Clock Tower (aka Clock Tower 2). I know, it can be a bit confusing. Unlike its predecessor however, Alyssa (our "sole" protagonist) is stalked by a variety of monsters as she solves puzzles and pieces mysteries together thoughout the game's three chapters. The Struggle Within also spices the formula up by giving Alyssa an alter ego "Mr. Bates" who she can transform into almost at will in order to interact with and trigger specific events. A key feature that plays an important role in unlocking all of the possible story events and endings.
 
@@ -21,21 +21,21 @@ Although the game will require multiple playthroughs in order to see all of the 
 
 Without further ado, let's jump into it!
 
-# 3) Walkthrough
+# Walkthrough
 
-### Chapter 1 - Yellow Cursed Doll
+### Chapter 1
 
-### Chapter 2 - 
+### Chapter 2
 
-### Chapter 3 - 
+### Chapter 3
 
-# 4) Achievement Guides
+# Achievement Guides
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560638.png">
 
 ### [Bon Appetit (2)](https://retroachievements.org/achievement/494711)
 _Find the Dining Key in Chapter 1_
-Found in the 1F Bathroom in a cupboard
+> Found in the 1F Bathroom in a cupboard
 
 ---
 
@@ -43,14 +43,14 @@ Found in the 1F Bathroom in a cupboard
 
 ### [Head, Shoulders, Knees and Toes (2)](https://retroachievements.org/achievement/494712)
 _Find all of the misplaced body parts in Chapter 1_
-#### Body Part 1
-Found in the 1F Toilet in the toilet
-#### Body Part 2
-Found in the 1F Bathroom in the bathtub
-#### Body Part 3
-Found in the 1F Dinette on the table
-#### Body Part 4
-Found in Ashley's Room on the second floor in a box
+> #### Part 1
+> Found in the 1F Toilet in the toilet
+> #### Part 2
+> Found in the 1F Bathroom in the bathtub
+> #### Part 3
+> Found in the 1F Dinette on the table
+> #### Part 4
+> Found in Ashley's Room on the second floor in a box
 
 ---
  
@@ -58,32 +58,30 @@ Found in Ashley's Room on the second floor in a box
 
 ### [Gotta Be Me (2)](https://retroachievements.org/achievement/494713)
 _Find the Amulet in Chapter 1_
-Found in the 1F Dinette on the floor after becoming Bates for the first time
-
+> Found in the 1F Dinette on the floor after becoming Bates for the first time
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560641.png">
 
 ### [Bring Me to Life (2)](https://retroachievements.org/achievement/494714)
 _Get a fright from the Samurai Armor in Chapter 1_
-After finding the Amulet you can interact with the Samurai in the 2F Stairwell.
-To be sure you don't get Ending G, you must interact with it before finding the Cursed Statue in Stephanie's room for the first time
-
+> After finding the Amulet you can interact with the Samurai in the 2F Stairwell  
+> To be sure you don't get Ending G, you must interact with the Samurai Armor before finding the Cursed Statue in Stephanie's room for the first time
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560642.png">
 
 #### [Keeper of the Key (2)](https://retroachievements.org/achievement/494715)
 _Find the Master Bedroom Key in Chapter 1_
->! Found in Michael's Room after interacting with the Cursed Statue in Stephanies Room for the first time
+> Found in Michael's Room after interacting with the Cursed Statue in Stephanies Room for the first time
 ---
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560643.png">
 
 #### [Because We Can Can (2)](https://retroachievements.org/achievement/494716)
 _Find the Oil Can in Chapter 1_
->! Found in the 1F Storage Room after saving Kathryn and locking Stephanie in the 1F Master Bedroom
->! You must interact with the heater twice before you can acquire it
+> _Found in the 1F Storage Room after saving Kathryn and locking Stephanie in the 1F Master Bedroom_
+> _You must interact with the heater twice before you can acquire it_
 ---
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560644.png">
