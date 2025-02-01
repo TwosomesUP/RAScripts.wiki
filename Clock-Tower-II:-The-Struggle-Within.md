@@ -29,17 +29,7 @@ Without further ado, let's jump into it!
 
 ### Chapter 3
 
-[Bon Appetit](#bonappetit)
-
 # Achievement Guides
-<a name="bonappetit"></a>
-<img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560638.png">
-
-<big><pre>
-[Bon Appetit (2)](https://retroachievements.org/achievement/494711)
-_Find the Dining Key in Chapter 1_
-</pre></big>
-
 
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560638.png">
 
@@ -53,7 +43,6 @@ Found in the 1F Bathroom in a cupboard
 
 ### [Head, Shoulders, Knees and Toes](https://retroachievements.org/achievement/494712)
 _Find all of the misplaced body parts in Chapter 1_
-<big>
 <pre>
 - Part 1 -
 Found in the 1F Toilet in the toilet
@@ -67,7 +56,6 @@ Found in the 1F Dinette on the table
 - Part 4 -
 Found in Ashley's Room in a box on the floor
 </pre>
-</big>
  
 <img align="left" width="72" height="72" src="https://media.retroachievements.org/Badge/560640.png">
 
@@ -119,9 +107,8 @@ Must have saved Kathryn and locked Stephanie in the 1F Master Bedroom
 
 ### [Hallpass](https://retroachievements.org/achievement/494718)
 _Find the Corridor Key in Chapter 1_
-<pre wrap>
-Found by speaking to Philip as Alyssa in the 1F Entryway after discovering the Cursed Statue 
-has gone missing in Stephanie's Room
+<pre>
+Found by speaking to Philip as Alyssa in the 1F Entryway after discovering the Cursed Statue has gone missing in Stephanie's Room
 
 Can also be found in the 1F Dinette if you speak to Philip as Bates. This will lead to Ending K.
 </pre>
