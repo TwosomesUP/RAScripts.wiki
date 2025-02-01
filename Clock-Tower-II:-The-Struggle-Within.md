@@ -707,3 +707,31 @@ _Complete the game with an Ending Rank of A in 2.5 hours or less_
 [The Ugly Truth (3)](https://retroachievements.org/achievement/495373)
 _Witness the consequences of your own reflection in Chapter 3_
 </pre></big>
+
+# Endings
+
+### Ending M
+
+### Ending L
+
+### Ending K
+
+### Ending J
+
+### Ending I
+
+### Ending H
+
+### Ending G
+
+### Ending F
+
+### Ending E
+
+### Ending D
+
+### Ending C
+
+### Ending B
+
+### Ending A
