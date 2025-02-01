@@ -85,7 +85,7 @@ _Witness a feudal warrior come to life in Chapter 1_
 
 After finding the Amulet you can interact with the Samurai in the 2F Stairwell
 
-_To be sure you don't get Ending G, you must interact with the Samurai Armor before finding the Cursed Statue in Stephanie's room for the first time_
+_* To be sure you don't get Ending G, you must interact with the Samurai Armor before finding the Cursed Statue in Stephanie's room for the first time_
 
 ***
     
@@ -109,7 +109,7 @@ _Find the Oil Can in Chapter 1_
 
 Found in the 1F Storage Room after saving Kathryn and locking Stephanie in the 1F Master Bedroom
 
-_You must interact with the heater twice before you can acquire it_
+_* You must interact with the heater twice before you can acquire it_
 
 ***
     
@@ -122,7 +122,7 @@ _Read a letter from your father unfolding the mystery of the curse in Chapter 1_
 
 Found in the 1F Master Bedroom after speaking to Kathryn in the 1F Storage Room
 
-_Must have saved Kathryn and locked Stephanie in the 1F Master Bedroom_
+_* Must have saved Kathryn and locked Stephanie in the 1F Master Bedroom_
 
 ***
     
@@ -135,7 +135,7 @@ _Find the Corridor Key in Chapter 1_
 
 Found by speaking to Philip as Alyssa in the 1F Entryway after discovering the Cursed Statue has gone missing in Stephanie's Room
 
-_Can also be found in the 1F Dinette if you speak to Philip as Bates. This will lead to Ending K._
+_* Can also be found in the 1F Dinette if you speak to Philip as Bates. This will lead to Ending K._
 
 ***
     
@@ -148,7 +148,7 @@ _Find the Lighter in Chapter 1_
 
 Found in the Basement on the table after acquiring the Corridor Key from Philip
 
-_Must not be on the Ending K route_
+_* Must not be on the Ending K route_
 
 ***
     
@@ -161,7 +161,7 @@ _Find the Cursed Statue in Chapter 1_
 
 Found in the 1F Den after speaking to Philip in the Basement
 
-_In order for it to appear you must travel to at least the 1F Dinette and then re-enter the 1F Den. You'll be able to pick the statue up after speaking to Philip_
+_* In order for it to appear you must travel to at least the 1F Dinette and then re-enter the 1F Den. You'll be able to pick the statue up after speaking to Philip_
 
 ***
     
